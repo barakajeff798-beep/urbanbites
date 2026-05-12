@@ -1,0 +1,155 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial;
+  background:#f4f4f4;
+}
+
+header{
+  background:#111;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+}
+
+.logo{
+  font-size:30px;
+  color:#ff9800;
+  font-weight:bold;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:15px;
+}
+
+.hero{
+  height:90vh;
+  background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-content{
+  text-align:center;
+  background:rgba(0,0,0,0.6);
+  padding:40px;
+  border-radius:10px;
+  color:white;
+}
+
+.hero-content h1{
+  font-size:60px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  background:#ff9800;
+  color:white;
+  padding:15px 30px;
+  text-decoration:none;
+  border-radius:5px;
+}
+
+.categories,
+.menu-page,
+.cart-page,
+.contact-page{
+  padding:60px 30px;
+  text-align:center;
+}
+
+.card-container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:25px;
+  margin-top:30px;
+}
+
+.card{
+  background:white;
+  width:280px;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  padding-bottom:20px;
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.card h3{
+  margin:15px 0;
+}
+
+.card p{
+  color:#ff9800;
+  font-weight:bold;
+}
+
+.card button,
+.login-form button,
+.contact-page button{
+  background:#ff9800;
+  color:white;
+  border:none;
+  padding:12px 20px;
+  margin-top:15px;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+.login-page{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-form{
+  background:white;
+  padding:40px;
+  width:350px;
+  border-radius:10px;
+  box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+.login-form input,
+.contact-page input,
+.contact-page textarea{
+  width:100%;
+  padding:15px;
+  margin-top:15px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+.cart-box{
+  background:white;
+  max-width:500px;
+  margin:auto;
+  padding:40px;
+  border-radius:10px;
+}
+
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
